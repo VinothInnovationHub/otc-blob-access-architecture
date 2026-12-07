@@ -1,0 +1,26 @@
+1. Open with the context (30 seconds)
+
+"Thanks for making time. Before I show the demo, let me give you a quick picture of the problem we're solving for Nationwide Business Banking.
+
+When a business customer asks for a loan, the RM has to write a credit memo, called the OTC. It's the internal note the approvers use to decide: here's the company, here are the risks, here's our recommendation."
+
+2. The problem (30 seconds)
+
+"Today the RM does this entirely by hand. They read a long IM about the company, check it against the GDG guidance, copy out the key information and type the memo from scratch for every deal.
+
+It's slow, it leads to errors and rework, and it doesn't scale when deal volumes go up."
+
+3. What the solution does (30 seconds)
+
+"So we're using AI to change the RM's job from writing to reviewing. The AI reads the IM, checks it against the GDG, flags gaps and risks, and drafts the memo. The RM reviews, edits and approves.
+
+And importantly, the data stays inside NBS's environment, a human approves everything, and every step is recorded."
+
+4. Set up what they're about to see (15 seconds)
+
+"In the next few minutes I'll show you four things:
+
+The RM uploading the IM and GDG
+AI pulling out the key information
+AI flagging gaps and risks
+The draft memo, ready for the RM to review"
